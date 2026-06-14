@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "P2P Stream Player",
+  "description": "Stream local video files directly to a peer browser over WebRTC.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "P2P Stream Player",
+    "default_popup": "player.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["storage"]
+}
